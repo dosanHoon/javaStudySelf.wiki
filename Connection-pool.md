@@ -96,3 +96,5 @@ public class ConnectionPool {
 }
 ```
 server.xml 의 정보를 불러와 Connectiopool 을 생성하고 해당 Connection 정보를 return
+
+https://tomcat.apache.org/tomcat-7.0-doc/jdbc-pool.html
