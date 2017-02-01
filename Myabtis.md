@@ -37,7 +37,7 @@ ex)orcle , mysql
 [Oracle architecture 참고](http://o2sunn.tistory.com/21)
 
 ####Data Block, Extent, Segment
-![database](http://cfile7.uf.tistory.com/image/140B8C4F50F6C9F0226455)
+![database](http://cfile7.uf.tistory.com/image/140B8C4F50F6C9F0226455)  
 [참고](http://hayleyfish.tistory.com/74)
 
 
