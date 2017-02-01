@@ -2,7 +2,7 @@
 # Mybatis
 
 ### DATA 타입
-mysql
+ex) Mysql DATA 타입
 
 데이터타입  | 크기 | 예제
 ------------- | -------------|----------
@@ -11,8 +11,6 @@ VARCHAR(n)  | 최대 n 까지(<=65535) | VARCHAR(100)'Hello'는 5바이트 사�
 TINYBLOB(n)  | 최대 n (<=255) | 바이너리 데이터로 취급
 BLOB(n)  | 최대 n (<=65535) | 바이너리 데이터로 취급
 
-{: .table}
-
 데이터타입  | 크기 | 최소값 | 최대값
 ------------- | -------------|----------|----------
 TINYINT  | 1 | -128<br/>*0 |127 <br/>*255
@@ -20,8 +18,13 @@ SMALLINT  | 2 | -32768<br/>*0 |32767<br/>*65535
 MEDIUMINT  | 3 | -8388608 <br/> *0 |8388607 <br/> *16777215
 INT or INTEGER  | 4 | -2147483648 <br/> *0 |2147483647 <br/> *4294967295 
 
-{: .table}
-
 *UNSIGNED 일 경우
 
-[참고](http://ra2kstar.tistory.com/82)
+[mysql data 타입 참고](http://ra2kstar.tistory.com/82)  
+[oracle data 타입 참고](http://blog.daum.net/jinfengkuy1/51)  
+[텍스트파일(아스키파일) / 이진파일(바이너리파일) 의 차이점 참고](http://mwultong.blogspot.com/2006/09/text-file-binary-file.html)
+
+###DBMS 
+DBMS (database management system) 데이터베이스 관리 시스템
+
+
