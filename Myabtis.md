@@ -28,14 +28,17 @@ INT or INTEGER  | 4 | -2147483648 <br/> *0 |2147483647 <br/> *4294967295
 DBMS (database management system) 데이터베이스 관리 시스템
 ex)orcle , mysql
 
+###Oracle architecture
 ####Oracle SGA/PGA
  * SGA(System Global Area) - 모든 사용자가 공유 가능하여 사용 
  * PGA(Program Global Area) - 사용자마다 공유하지 않고 개별적으로 사용
 
 [Oracle SGA/PGA 참고](http://1duffy.tistory.com/18)
+[Oracle architecture 참고](http://o2sunn.tistory.com/21)
 
-####Oracle SGA/PGA
- * SGA(System Global Area) - 모든 사용자가 공유 가능하여 사용 
- * PGA(Program Global Area) - 사용자마다 공유하지 않고 개별적으로 사용
+####Data Block, Extent, Segment
+![database](http://cfile7.uf.tistory.com/image/140B8C4F50F6C9F0226455)
+[참고](http://hayleyfish.tistory.com/74)
+
 
 
