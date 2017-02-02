@@ -33,10 +33,23 @@ ex)orcle , mysql
  * SGA(System Global Area) - 모든 사용자가 공유 가능하여 사용 
  * PGA(Program Global Area) - 사용자마다 공유하지 않고 개별적으로 사용
 
-[Oracle SGA/PGA 참고](http://1duffy.tistory.com/18)
+[Oracle SGA/PGA 참고](http://1duffy.tistory.com/18)  
 [Oracle architecture 참고](http://o2sunn.tistory.com/21)
 
-####Data Block, Extent, Segment
+###Oracle Sql 처리 과정
+####* Parse(구문분석) -> Bind( 바인드) -> Execute(실행) -> Fetch(인출)
+![](http://cfile3.uf.tistory.com/image/23014F4E51F69BF324D8EF)
+
+#### ※ SQL 파싱(Parsing)
+파싱종류	| 설명
+-------|-----
+소프트파싱 (Soft Parsing) | SQL과 실행계획을 캐시에서 찾아 곧바로 실행단계로 넘어가는 경우
+하드파싱(Hard Parsing) | SQL과 실행계획을 캐시에서 찾지 못해 최적화 과정을 거치고 나서 실행단계로 넘어가는 경우
+#### ※ Optimizer : 만들어져있는 가장 좋은 인덱스에 실행계획 생성
+(최적의 SQL사용 + 전략적 인덱스 구성, 각종 무결성 제약조건 설정)
+[참고](http://www.dbguide.net/db.db?cmd=view&boardUid=148212&boardConfigUid=9&categoryUid=216&boardIdx=137&boardStep=1)
+
+###Data Block, Extent, Segment
 ![database](http://cfile7.uf.tistory.com/image/140B8C4F50F6C9F0226455)  
 [참고](http://hayleyfish.tistory.com/74)
 
