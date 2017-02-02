@@ -1,5 +1,5 @@
 
-# Mybatis
+##DATABASE
 
 ### DATA 타입
 ex) Mysql DATA 타입
@@ -53,5 +53,66 @@ ex)orcle , mysql
 ![database](http://cfile7.uf.tistory.com/image/140B8C4F50F6C9F0226455)  
 [참고](http://hayleyfish.tistory.com/74)
 
+##Mybatis
+
+#### 설치
+[mybatis lib](https://github.com/mybatis/mybatis-3/releases)  
+
+ mybatis-3.4.2.jar 라이브러리추가  
+
+#### configuration
+
+```
+<configuration>
+  <environments default="development">
+    <environment id="development">
+      <transactionManager type="JDBC"/>
+      <dataSource type="POOLED">
+        <property name="driver" value="${driver}"/>
+        <property name="url" value="${url}"/>
+        <property name="username" value="${username}"/>
+        <property name="password" value="${password}"/>
+      </dataSource>
+    </environment>
+  </environments>
+  <mappers>
+    <mapper resource="org/mybatis/example/BlogMapper.xml"/>
+  </mappers>
+</configuration>
+```
+
+### SqlSessionFactory 빌드
 
 
+```
+String resource = "org/mybatis/example/mybatis-config.xml";
+InputStream inputStream = Resources.getResourceAsStream(resource);
+SqlSessionFactory sqlSessionFactory = new SqlSessionFactoryBuilder().build(inputStream);
+```
+
+### SQL 구문 매핑
+
+
+```
+<mapper namespace="org.mybatis.example.BlogMapper">
+  <select id="selectBlog" resultType="Blog">
+    select * from Blog where id = #{id}
+  </select>
+</mapper>
+```
+
+### 매핑된 SQL 구문 호출
+
+
+```
+Blog blog = (Blog) session.selectOne("org.mybatis.example.BlogMapper.selectBlog", 101);
+```
+
+```
+BlogMapper mapper = session.getMapper(BlogMapper.class);
+Blog blog = mapper.selectBlog(101);
+```
+
+2번째 권장
+
+[참고](http://www.mybatis.org/mybatis-3/ko/getting-started.html)
