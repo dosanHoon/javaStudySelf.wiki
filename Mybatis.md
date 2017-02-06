@@ -26,7 +26,7 @@ INT or INTEGER  | 4 | -2147483648 <br/> *0 |2147483647 <br/> *4294967295
 
 ###DBMS 
 DBMS (database management system) 데이터베이스 관리 시스템
-ex)orcle , mysql
+ex)oracle , mysql
 
 ###Oracle architecture
 ####Oracle SGA/PGA
