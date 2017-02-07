@@ -73,3 +73,19 @@ LEFT OUTER JOIN table2
 ON table1.column_name=table2.column_name;
 ```
 ![LEFT OUTER JOIN](http://www.w3schools.com/sql/img_leftjoin.gif)
+
+### 집계함수
+* sum()
+* avg()
+* count()
+
+### WHERE 및 HAVING을 사용하여 행 필터링
+* WHERE 에는 집계함수가 들어갈수 없다.
+
+[참고](http://egloos.zum.com/sweeper/v/3000619)
+
+### 서브쿼리
+
+* **스칼라서브쿼리** : SELET 절에서 함수처럼 사용되는 쿼리문을 말하면 **반환 값은 한개 **여야 한다.
+* **인라인뷰** : FROM 절에서 임시 공간에 테이블을 생성하여 사용하는 뷰와 비슷한 저장 형태
+* **서브쿼리** : WHERE 조건 절에서 비교형태로 사용 되는 형태
