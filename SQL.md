@@ -89,3 +89,11 @@ ON table1.column_name=table2.column_name;
 * **스칼라서브쿼리** : SELET 절에서 함수처럼 사용되는 쿼리문을 말하면 **반환 값은 한개 **여야 한다.
 * **인라인뷰** : FROM 절에서 임시 공간에 테이블을 생성하여 사용하는 뷰와 비슷한 저장 형태
 * **서브쿼리** : WHERE 조건 절에서 비교형태로 사용 되는 형태
+
+### UNION
+```
+SELECT column_name(s) FROM table1
+UNION
+SELECT column_name(s) FROM table2;
+```
+[참고](http://www.1keydata.com/kr/sql/sql-union-all.php)
