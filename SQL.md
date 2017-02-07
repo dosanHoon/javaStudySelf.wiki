@@ -39,3 +39,37 @@
 select 문 실행과정에서 Fatch만 없고 나머지는 동일합니다  
 [참고](http://titanwing.tistory.com/entry/SQL-문장-실행-원리)
 
+### SQL 쿼리 문
+
+* INSERT
+
+```
+INSERT INTO table_name (column1,column2,column3,...)
+VALUES (value1,value2,value3,...);
+```
+
+* INSERT INTO SELECT
+```
+INSERT INTO table2
+(column_name(s))
+SELECT column_name(s)
+FROM table1;
+```
+
+* INNER JOIN
+```
+SELECT column_name(s)
+FROM table1
+INNER JOIN table2
+ON table1.column_name=table2.column_name;
+```
+![innerjoin](http://www.w3schools.com/sql/img_innerjoin.gif)
+
+* LEFT OUTER JOIN
+```
+SELECT column_name(s)
+FROM table1
+LEFT OUTER JOIN table2
+ON table1.column_name=table2.column_name;
+```
+![LEFT OUTER JOIN](http://www.w3schools.com/sql/img_leftjoin.gif)
