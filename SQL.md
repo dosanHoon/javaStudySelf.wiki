@@ -97,7 +97,7 @@ UNION
 SELECT column_name(s) FROM table2;
 ```
 
-Union : 중복 제거
+Union : 중복 제거  
 Union ALL : 중복 포함
 
 [참고](http://www.1keydata.com/kr/sql/sql-union-all.php)
